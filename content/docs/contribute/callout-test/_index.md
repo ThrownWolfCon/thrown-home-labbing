@@ -23,13 +23,15 @@ weight: 99
 
 {{< callout type="important" >}}
   **Important:** you must restart the service after this step.
-
-  ```
-    {{< callout type="important" >}}
-  **Important:** you must restart the service after this step.
-  {{< /callout >}}
-  ```
 {{< /callout >}}
+
+To show a shortcode as text instead of running it, write it as `{{</* */>}}`:
+
+```text
+{{</* callout type="important" */>}}
+  **Important:** you must restart the service after this step.
+{{</* /callout */>}}
+```
 
 ## Custom icon and emoji
 
@@ -50,12 +52,13 @@ weight: 99
 {{< callout type="info" >}}
   Callouts can hold **bold**, `inline code`, [links](/docs/), and lists:
 
-  - First thing
-  - Second thing
+- First thing
+- Second thing
 {{< /callout >}}
 
 ## GitHub-style alerts (render hook, not a shortcode)
 
+<!-- markdownlint-disable MD028 -->
 > [!NOTE]
 > Useful information the reader should notice.
 
@@ -70,6 +73,7 @@ weight: 99
 
 > [!CAUTION]
 > Advises about risks or negative outcomes.
+<!-- markdownlint-enable MD028 -->
 
 ## Plain blockquote (for comparison)
 
