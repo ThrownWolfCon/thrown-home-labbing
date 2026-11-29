@@ -18,7 +18,7 @@ weight: 99
 {{< /callout >}}
 
 {{< callout type="error" >}}
-  **Error:** this will delete data. There is no undo.
+  **Error:** this deletes data. There is no undo.
 {{< /callout >}}
 
 {{< callout type="important" >}}
