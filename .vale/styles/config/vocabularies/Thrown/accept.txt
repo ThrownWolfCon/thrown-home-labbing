@@ -2,6 +2,7 @@ Alloy
 cgroups?
 df
 du
+Fullstack
 healthcheck
 helpdesk
 Hextra
