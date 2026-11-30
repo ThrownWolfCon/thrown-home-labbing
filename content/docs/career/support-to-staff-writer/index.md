@@ -20,6 +20,10 @@ This page lays out those ladders honestly, using the job descriptions that GitLa
 - The fastest bridge is doing writing work *now*: documentation contributions, knowledge base articles, and a portfolio that shows decisions, not just pages.
 {{< /callout >}}
 
+## How Support Skills help in Staff Writing
+
+- Support people see a lot of things.
+
 ## What "staff" actually means
 
 In most tech companies, individual contributor ladders run something like this:
