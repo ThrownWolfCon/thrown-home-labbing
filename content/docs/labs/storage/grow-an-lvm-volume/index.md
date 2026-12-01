@@ -1,5 +1,5 @@
 ---
-title: "Grow an lvm volume"
+title: "Grow an LVM volume"
 # linkTitle: "Short sidebar title"
 description: "TODO: one sentence, the skill this keeps sharp."
 weight: 30
