@@ -52,3 +52,6 @@ tracert
 unicast
 wlan
 wlanreport
+Kuma
+Webmin
+Greenbone
