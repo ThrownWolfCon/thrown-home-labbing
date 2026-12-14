@@ -15,6 +15,12 @@ tags: ["Networking", "Windows"]
 
 My daughter wanted a Steam game, so the Linux guy booted into Windows. While I was there, I worked through my network troubleshooting notes on the Windows side, starting at the bottom: is the link up, what's my IP, and who's next door?
 
+## Watch the video
+
+{{< youtube qjst8df7U6M >}}
+
+[Watch part 1 on YouTube](https://www.youtube.com/watch?v=qjst8df7U6M)
+
 {{< callout type="default" >}}
 **Windows network troubleshooting for a Linux guy** is a five-part Thrown Wolf video series. Every command below was run on my own Windows desktop, and the output is what I got.
 

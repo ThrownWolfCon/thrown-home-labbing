@@ -15,6 +15,12 @@ tags: ["Networking", "Windows"]
 
 Part 3 is ports and the firewall: every live connection with the process behind it, what's listening, old-school netstat, Test-NetConnection, then the three firewall profiles and what's allowed in.
 
+## Watch the video
+
+{{< youtube g4tLhX8RTGQ >}}
+
+[Watch part 3 on YouTube](https://www.youtube.com/watch?v=g4tLhX8RTGQ)
+
 {{< callout type="default" >}}
 **Windows network troubleshooting for a Linux guy** is a five-part Thrown Wolf video series. Every command below was run on my own Windows desktop, and the output is what I got.
 

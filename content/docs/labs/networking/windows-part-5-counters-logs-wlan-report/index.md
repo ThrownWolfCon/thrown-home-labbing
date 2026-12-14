@@ -15,6 +15,12 @@ tags: ["Networking", "Windows"]
 
 Part 5 wraps the series: live counters, Resource Monitor, the event logs I used to live in, and netsh wlan show wlanreport, a Wi-Fi report built right into Windows that I had no idea existed.
 
+## Watch the video
+
+{{< youtube w_i-8bGpQh0 >}}
+
+[Watch part 5 on YouTube](https://www.youtube.com/watch?v=w_i-8bGpQh0)
+
 {{< callout type="default" >}}
 **Windows network troubleshooting for a Linux guy** is a five-part Thrown Wolf video series. Every command below was run on my own Windows desktop, and the output is what I got.
 

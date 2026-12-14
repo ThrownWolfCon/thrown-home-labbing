@@ -15,6 +15,12 @@ tags: ["Networking", "Windows"]
 
 Part 4 hits the application layer with curl.exe and Invoke-WebRequest, breaks a request into DNS, connect, TLS and total time, then tries packet capture with netsh trace and pktmon. Learning in public, error 3 and all.
 
+## Watch the video
+
+{{< youtube lsowDFedmOg >}}
+
+[Watch part 4 on YouTube](https://www.youtube.com/watch?v=lsowDFedmOg)
+
 {{< callout type="default" >}}
 **Windows network troubleshooting for a Linux guy** is a five-part Thrown Wolf video series. Every command below was run on my own Windows desktop, and the output is what I got.
 

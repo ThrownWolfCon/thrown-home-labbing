@@ -15,6 +15,12 @@ tags: ["Networking", "Windows"]
 
 Part 2 climbs to routing and DNS: which route wins, pathping (Windows' answer to mtr), tracert, and how Windows decides who answers a name. Hosts file, cache, then the DNS server.
 
+## Watch the video
+
+{{< youtube x1ZprsfoTd0 >}}
+
+[Watch part 2 on YouTube](https://www.youtube.com/watch?v=x1ZprsfoTd0)
+
 {{< callout type="default" >}}
 **Windows network troubleshooting for a Linux guy** is a five-part Thrown Wolf video series. Every command below was run on my own Windows desktop, and the output is what I got.
 
